@@ -35,7 +35,6 @@ export type ISignInOrganization = {
     name: IOrganization["name"];
     id: IOrganization["id"];
     status?: IOrganization['status'];
-    creatorUserId?: IOrganization["creatorUserId"];
     ownerUserIds?: IOrganization["ownerUserIds"];
     organizationGroupId?: IOrganization["organizationGroupId"];
     accountType?: IOrganization["accountType"];
@@ -57,10 +56,7 @@ export interface ISignInResponse {
     userRoles?: Array<IRole>;
     standAloneInfo?: IUser_SUSI["standAloneInfo"];
 }
-export interface IListUserOrganizationsResponse {
-    name: IOrganization["name"];
-    id: IOrganization["id"];
-}
+export type IListUserOrganizationsResponse = ISignInOrganization;
 export interface IGetOrganizationResponse extends IOrganization {
 }
 export interface ICreateOrganizationResponse {
@@ -275,6 +271,12 @@ export interface IGetUserInfoResponse {
 }
 export interface IGetOrganizationInfoResponse {
     organizationInfo: IOrganization;
+}
+export interface IGetApplicationInfoResponse {
+    applicationInfo: IApplication;
+}
+export interface IUpdateApplicationFeaturesResponse {
+    applicationRes: IApplication;
 }
 export interface IGetChatBotResponse {
     responseText: string;

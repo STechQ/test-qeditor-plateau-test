@@ -273,6 +273,9 @@ export interface IRelatedModuleItem {
     moduleType: "version" | "reference" | "owned";
     updateStrategy?: string;
 }
+export interface IApplicationFeatures {
+    disablePrimitiveComponents?: boolean;
+}
 export interface IApplication extends IObject {
     objectType: "application";
     relatedModules?: Array<IRelatedModuleItem>;
@@ -291,6 +294,7 @@ export interface IApplication extends IObject {
     lastPublishDate?: Date;
     tags?: Array<ITagValue>;
     copyApp?: ICopyApp;
+    features?: IApplicationFeatures;
     isCopiedApp?: boolean;
 }
 export interface IApplicationExtended extends IApplication {

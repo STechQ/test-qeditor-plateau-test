@@ -1,4 +1,4 @@
-import { ActionType, DateTime } from "../runtimemodels/types";
+import { DateTime } from "../runtimemodels/types";
 import { IRuntimeUser } from "../runtimeObjects/namedobjects/IRuntimeUser";
 export interface IActivity {
     taskDefinitionKey: string;
@@ -7,7 +7,7 @@ export interface IActivity {
     uniqueKeys?: Array<string>;
     taskId?: string;
     actionLabel?: string;
-    actionType?: ActionType | 'addActivity';
+    actionType?: string;
     completed: boolean;
     user: IRuntimeUser;
     assignedUserId?: string;

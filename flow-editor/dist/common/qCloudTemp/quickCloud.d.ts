@@ -12,6 +12,8 @@ export declare const APP_ITEM_CONTENT_TYPES: string[];
 export { ObjectID };
 export type AuthenticationType = "QCLOUDAUTH" | "ADFS";
 export type ModelHistoryType = "update" | "delete" | "checkin" | "publish" | "ownerItemDelete";
+/** Silme history'leri: sürümleri yoktur, sürüm sırasına dahil edilmezler. */
+export declare const MODEL_DELETE_HISTORY_TYPES: ReadonlyArray<ModelHistoryType>;
 export type DomainObjectType = "domain";
 export type OrgGroupObjectType = "orgGroup";
 export type ApplicationObjectType = "application";

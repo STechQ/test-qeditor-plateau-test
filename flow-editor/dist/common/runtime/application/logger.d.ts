@@ -124,6 +124,7 @@ export declare const LogCodes: {
     readonly wm2041: "wm-2041";
     readonly wm2042: "wm-2042";
     readonly wm2043: "wm-2043";
+    readonly wm2045: "wm-2045";
     readonly wm2100: "wm-2100";
     readonly wm2101: "wm-2101";
     readonly wm2102: "wm-2102";

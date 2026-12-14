@@ -32,7 +32,7 @@ export declare const RawExportPaths: {
     historyBody: (historyInfoId: string, key: string) => string;
 };
 /** Silme kayıtlarının sürümü ve body'si yok; pakete alınmazlar. */
-export declare const RAW_EXPORT_EXCLUDED_HISTORY_TYPES: readonly ["delete", "ownerItemDelete"];
+export declare const RAW_EXPORT_EXCLUDED_HISTORY_TYPES: readonly import("./quickCloud").ModelHistoryType[];
 export interface IRawExportMissingBody {
     kind: "model" | "history";
     infoId: string;

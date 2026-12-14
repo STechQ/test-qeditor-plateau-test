@@ -128,6 +128,7 @@ export interface IWFEDBActivity {
     uniqueKeys?: IActivity["uniqueKeys"];
     actionLabel?: IActivity["actionLabel"];
     actionType?: IActivity["actionType"];
+    completed?: IActivity["completed"];
     user: IActivity["user"];
     assignedUserId?: IActivity["assignedUserId"];
     assignedSwimlaneId?: IActivity["assignedSwimlaneId"];
