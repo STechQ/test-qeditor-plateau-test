@@ -8,12 +8,12 @@
             // runtime.html accesses window.parent.quickVersions immediately on load.
             window.quickVersions = window.quickVersions || {};
             window.quickVersions["@stechquick/qeditor"] = { 
-                version: "4.5.1-1-BETA-release-studioTEST-V4-2026.12.15.01.41", 
+                version: "4.5.1-1-BETA-release-studioTEST-V4-2026.12.15.10.09", 
                 date: new Date().toString() 
             };
             const scr = document.createElement("script");
             scr.charset = "UTF-8";
-            scr.src = "./standAlone.js?ver=4.5.1-1-BETA-release-studioTEST-V4-2026.12.15.01.41";
+            scr.src = "./standAlone.js?ver=4.5.1-1-BETA-release-studioTEST-V4-2026.12.15.10.09";
             document.body.appendChild(scr);
             document.addEventListener("keydown", function (event) { 
                 if ((event.ctrlKey || event.metaKey) && (event.key.toLowerCase() === "z" || event.key.toLowerCase() === "y")) {
