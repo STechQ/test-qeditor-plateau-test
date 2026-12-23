@@ -1,7 +1,7 @@
 {
   "name": "plateauUI",
-  "version": "4.5.1-1-BETA-release-studioTEST-V4-2026.12.22.00.18",
+  "version": "4.5.4-0-BETA-release-studioTEST-V4-2026.12.23.17.10",
   "branch": "release/studioTEST-V4",
-  "commit": "d1df426ac53c1e1acb75c1e1e1d4dc9f40e5eac8",
-  "buildDate": "2026-12-21T21:19:55.196Z"
+  "commit": "552748580ec69cb51c642b16cdaa70122c1e5582",
+  "buildDate": "2026-12-23T14:11:31.024Z"
 }

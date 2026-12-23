@@ -11,7 +11,7 @@ import { IFile } from "../../../../../common/everything/workflow/runtimeObjects/
 import { IActionData } from "../../../../../common/everything/workflow/runtimeObjects/IAction";
 import { IProcessInstance } from "../../../../../common/everything/workflow/runtimeObjects/namedobjects/IProcessInstance";
 import { IWFEDBProcessInst } from "../../../../../common/everything/workflow/runtimeObjects/IWFEDB";
-import { IEditableRuntimePersona } from "../../../../../common/everything/workflow/runtimeObjects/namedobjects/IRuntimePersona";
+import { IEditableRuntimePersona, IRuntimePersona } from "../../../../../common/everything/workflow/runtimeObjects/namedobjects/IRuntimePersona";
 import { ISwimlaneItem } from "../../../../../common/everything/accessmanager/designtime/ISwimlaneDesign";
 import { ISessionResponseWFE } from "../../../../../common/everything/workflow/dtos/session";
 import type ICacheManager from "../../../../../common/runtime/infrastructure/cache/ICacheManager";
@@ -47,6 +47,7 @@ export interface IPlatformWFFAdaptor {
     };
     accessmanager: {
         getPersona(personaId: string): Promise<IEditableRuntimePersona>;
+        resolvePersona(persona: IRuntimePersona): Promise<IEditableRuntimePersona>;
         getSwimlanes(): Promise<Array<ISwimlaneItem>>;
     };
     wfe: {

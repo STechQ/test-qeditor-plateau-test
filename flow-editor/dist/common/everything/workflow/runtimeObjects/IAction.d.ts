@@ -1,6 +1,6 @@
 import { IExpressionData } from "../../dataType/runtimemodels/IExpression";
 import { ActionType } from "../runtimemodels/types";
-import { IActionFunction } from "../../action/IActionDesign";
+import { IActionFunction, IActionMapping } from "../../action/IActionDesign";
 type IActionBase = {
     label: string;
     privileges: Array<string>;
@@ -11,10 +11,12 @@ export type IAction = IActionBase & ({
     actionId?: never;
     designId?: never;
     function?: never;
+    mapping?: never;
     description?: never;
 } | {
     actionId: string;
     function: IActionFunction;
+    mapping?: IActionMapping;
     description?: string;
     designId?: string;
     actionType?: never;

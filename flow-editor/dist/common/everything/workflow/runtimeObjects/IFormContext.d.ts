@@ -1,3 +1,4 @@
+import { ISwimlaneItem } from "../../accessmanager/designtime/ISwimlaneDesign";
 import { IInform } from "./INotificationObject";
 import { ITask } from "./ITask";
 import { IRuntimeSwimlane } from "./namedobjects/IRuntimeSwimlane";
@@ -19,6 +20,7 @@ export type IFormContextTaskWFE = {
     statusDescription: ITask["statusDescription"];
     assignee: {
         swimlane: ITask["swimlane"];
+        description?: ISwimlaneItem["description"];
     } | {
         user: {
             userId: IRuntimeUser["userId"];

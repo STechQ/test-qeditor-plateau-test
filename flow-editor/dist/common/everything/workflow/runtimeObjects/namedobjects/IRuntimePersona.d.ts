@@ -19,6 +19,8 @@ export type RuntimeSwimlaneInput = string | {
 /** Editable API is separate from the plain persona stored in user/session payloads. */
 export interface IEditableRuntimePersona extends IRuntimePersona {
     readonly roles: ReadonlyArray<IEditableRuntimeRole>;
+    /** True when the persona holds the role, directly or through a role that inherits from it. */
+    hasRole(roleId: string): boolean;
     addRole(role: RuntimeRoleInput): this;
     /** Remove a role by its runtime ID; retain shared and explicitly added swimlanes. */
     removeRole(role: string | {

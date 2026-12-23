@@ -66,7 +66,8 @@ type LetType<T> = {
 type AddFieldType<T> = {
     [K: string]: {
         $function?: FunctionType<T>;
-        $let: LetType<T>;
+        $let?: LetType<T>;
+        $concatArrays?: string[];
     };
 };
 type GroupFieldType<T> = {
@@ -104,6 +105,7 @@ type UnwindType = string | {
 };
 type UnionType = {
     coll: string;
+    pipeline?: Array<AggregateType<any>>;
 };
 export type AggregateType<T> = {
     $match?: FilterTypeNullable<T> | FilterTypeOrAnd<T>;

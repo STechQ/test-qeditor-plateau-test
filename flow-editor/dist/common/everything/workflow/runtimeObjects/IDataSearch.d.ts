@@ -11,10 +11,25 @@ export type IValidationResult = {
 };
 export type IQueryBuildTypes = Filter<Document>;
 export type HumanReadableCollName = "instance";
+export type IJoinLookup = {
+    from: CollectionName;
+    localField: string;
+    foreignField: string;
+    as: string;
+};
+type BooleanParamKeys = {
+    [K in keyof IDataSearchParams]-?: NonNullable<IDataSearchParams[K]> extends boolean ? K : never;
+}[keyof IDataSearchParams];
+export type IJoinDefinition = {
+    as: string;
+    enabledBy: BooleanParamKeys;
+    lookups: Array<IJoinLookup>;
+};
 export declare const luceneCollDict: Record<HumanReadableCollName, {
     collNames: Array<CollectionName>;
     pidSeperated?: true;
     excludedFields: Array<string>;
+    joinCollNames?: Partial<Record<CollectionName, IJoinDefinition>>;
 }>;
 interface FieldObject {
     [key: string]: boolean | FieldObject;
@@ -31,6 +46,7 @@ export interface IDataSearchParams {
     offset?: number;
     fields?: FieldType;
     sort?: SortingOptions;
+    includeTasks?: boolean;
 }
 export type IDataSearchResult = {
     data: Array<any>;
